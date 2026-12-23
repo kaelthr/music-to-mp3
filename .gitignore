@@ -1,0 +1,16 @@
+# Python / 构建产物
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+
+# 二进制与发布包（放到 Releases）
+*.exe
+*.msi
+*.zip
+*.part.mp3
+
+# 本地缓存
+authst_cache.json
+ekey_cache.json
